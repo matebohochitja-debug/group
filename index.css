@@ -1,0 +1,31 @@
+header{
+	background-color: red;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 15px;
+}
+
+ h1{
+	color: white;
+}
+
+nav{
+	margin-left: auto;
+}
+
+nav a{
+	color: white;
+	margin: 10px;
+}
+
+ .search-box input{
+	padding: 10px;
+	width: 300px;
+}
+.search-box buttton{
+	width: 300px;
+	height: 40px;
+	padding: 10px;
+	box-sizing: border-box;
+}
